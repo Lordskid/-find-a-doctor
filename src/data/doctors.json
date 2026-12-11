@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Adekunle Adebayo",
+    "specialty": "Cardiology",
+    "city": "Ibadan",
+    "consultationFee": 15000,
+    "experience": 12,
+    "qualification": "MBBS, FWACP"
+  },
+  {
+    "id": 2,
+    "name": "Dr. Funke Oladipo",
+    "specialty": "Gynaecology",
+    "city": "Ibadan",
+    "consultationFee": 12000,
+    "experience": 10,
+    "qualification": "MBBS, FMCOG"
+  },
+  {
+    "id": 3,
+    "name": "Dr. Tunde Ibrahim",
+    "specialty": "General Practice",
+    "city": "Ibadan",
+    "consultationFee": 8000,
+    "experience": 8,
+    "qualification": "MBBS"
+  },
+  {
+    "id": 4,
+    "name": "Dr. Chioma Okonkwo",
+    "specialty": "Pediatrics",
+    "city": "Ibadan",
+    "consultationFee": 10000,
+    "experience": 9,
+    "qualification": "MBBS, FWACP"
+  },
+  {
+    "id": 5,
+    "name": "Dr. Olumide Faseun",
+    "specialty": "Dermatology",
+    "city": "Ibadan",
+    "consultationFee": 14000,
+    "experience": 11,
+    "qualification": "MBBS, FMCP"
+  },
+  {
+    "id": 6,
+    "name": "Dr. Aisha Sulaiman",
+    "specialty": "Internal Medicine",
+    "city": "Ibadan",
+    "consultationFee": 13000,
+    "experience": 13,
+    "qualification": "MBBS, FWACP"
+  },
+  {
+    "id": 7,
+    "name": "Dr. Samuel Adeoti",
+    "specialty": "Cardiology",
+    "city": "Ibadan",
+    "consultationFee": 16000,
+    "experience": 15,
+    "qualification": "MBBS, FWACP"
+  },
+  {
+    "id": 8,
+    "name": "Dr. Grace Eze",
+    "specialty": "Pediatrics",
+    "city": "Ibadan",
+    "consultationFee": 9000,
+    "experience": 7,
+    "qualification": "MBBS, FWACP"
+  },
+  {
+    "id": 9,
+    "name": "Dr. Kemi Akinola",
+    "specialty": "General Practice",
+    "city": "Ibadan",
+    "consultationFee": 7000,
+    "experience": 6,
+    "qualification": "MBBS"
+  },
+  {
+    "id": 10,
+    "name": "Dr. David Ojo",
+    "specialty": "Dermatology",
+    "city": "Ibadan",
+    "consultationFee": 11000,
+    "experience": 9,
+    "qualification": "MBBS, FMCP"
+  },
+  {
+    "id": 11,
+    "name": "Dr. Esther Balogun",
+    "specialty": "Gynaecology",
+    "city": "Ibadan",
+    "consultationFee": 12500,
+    "experience": 11,
+    "qualification": "MBBS, FMCOG"
+  },
+  {
+    "id": 12,
+    "name": "Dr. Michael Ajayi",
+    "specialty": "General Practice",
+    "city": "Ibadan",
+    "consultationFee": 7500,
+    "experience": 5,
+    "qualification": "MBBS"
+  }
+]
