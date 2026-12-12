@@ -1,6 +1,27 @@
+"use client";
+import { useState } from "react";
 export default function Navbar() {
+const [menuOpen, setMenuOpen] = useState(false);
   return (
-    <header className="w-full bg-white border-b border-gray-100">
+    <header className="relative w-full bg-white border-b border-gray-100">
+      {menuOpen && (
+  <nav className="absolute top-full left-0 w-full bg-white shadow-lg md:hidden z-50">
+    <div className="flex flex-col gap-5 p-6">
+      <a href="#home" onClick={() => setMenuOpen(false)}>
+        Home
+      </a>
+      <a href="#how-it-works" onClick={() => setMenuOpen(false)}>
+        How It Works
+      </a>
+      <a href="#about" onClick={() => setMenuOpen(false)}>
+        About Us
+      </a>
+      <a href="#contact" onClick={() => setMenuOpen(false)}>
+        Contact
+      </a>
+    </div>
+  </nav>
+)}
       <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
 
         {/* Logo */}
@@ -9,13 +30,21 @@ export default function Navbar() {
 
           <div>
             <h1 className="text-2xl font-bold text-blue-950">
-              eDOKITA
+              Lordskid
             </h1>
             <p className="text-xs text-blue-900 -mt-1">
               Find a Doctor
             </p>
           </div>
         </a>
+        <button
+  onClick={() => setMenuOpen(!menuOpen)}
+  className="md:hidden text-2xl text-blue-950"
+  aria-label="Toggle navigation menu"
+  aria-expanded={menuOpen}
+>
+  {menuOpen ? "✕" : "☰"}
+</button>
 
         {/* Navigation */}
         <nav className="hidden md:flex items-center gap-10">
@@ -44,6 +73,7 @@ export default function Navbar() {
         </div>
 
       </div>
+      
     </header>
   );
 }

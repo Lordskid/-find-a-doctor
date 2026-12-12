@@ -58,7 +58,7 @@ export default function Hero() {
         <div className="hidden md:flex justify-center items-center">
           <div className="w-80 h-80 rounded-full bg-teal-200 flex items-center justify-center">
             <span className="text-teal-700 text-2xl font-semibold">
-              eDOKITA
+              Lordskid
             </span>
           </div>
         </div>
