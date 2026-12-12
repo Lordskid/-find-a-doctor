@@ -56,7 +56,7 @@ export default function Hero() {
 
         {/* Right Content */}
         <div className="hidden md:flex justify-center items-center">
-          <div className="w-80 h-80 plus-full bg-teal-200 flex items-center justify-center">
+          <div className="w-80 h-80 rounded-full bg-teal-200 flex items-center justify-center">
             <span className="text-teal-700 text-6xl font-semibold">
             +
             </span>
